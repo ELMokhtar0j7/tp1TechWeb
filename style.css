@@ -1,0 +1,125 @@
+/* Reset and basic setup */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: linear-gradient(135deg, #fef6f6, #ffecec);
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Header */
+header {
+    background-color: #ff6b6b;
+    color: white;
+    text-align: center;
+    padding: 1.5em;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Form container */
+main {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 2em;
+}
+
+form {
+    background: white;
+    padding: 2em 2.5em;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* Labels and inputs */
+label {
+    font-weight: bold;
+    margin-bottom: 0.3em;
+}
+
+input, select {
+    padding: 0.7em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 1em;
+    transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #ff6b6b;
+    box-shadow: 0 0 5px rgba(255, 107, 107, 0.4);
+}
+
+/* Checkbox and radio */
+.checkbox, fieldset {
+    margin-top: 1em;
+}
+
+fieldset {
+    border: 1px solid #ddd;
+    padding: 1em;
+    border-radius: 8px;
+}
+
+legend {
+    font-weight: bold;
+    color: #ff6b6b;
+}
+
+/* Buttons */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.5em;
+}
+
+input[type="submit"], input[type="reset"] {
+    cursor: pointer;
+    border: none;
+    padding: 0.7em 1.5em;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+input[type="submit"] {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+input[type="reset"] {
+    background-color: #ddd;
+}
+
+input[type="submit"]:hover {
+    background-color: #ff5050;
+    transform: translateY(-2px);
+}
+
+input[type="reset"]:hover {
+    background-color: #ccc;
+    transform: translateY(-2px);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 1em;
+    background: #f7f7f7;
+    color: #666;
+    font-size: 0.9em;
+}
